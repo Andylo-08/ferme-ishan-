@@ -1,0 +1,6 @@
+{
+  "name": "FERME ISHAN",
+  "description": "Boutique en ligne officielle de FERME ISHAN à Niamey, Niger : vente de poules, poussins, chèvres, vaches et poissons vivants avec commande WhatsApp et gestion administrative.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
